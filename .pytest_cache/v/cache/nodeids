@@ -1,0 +1,13 @@
+[
+  "tests/test_terminal.py::test_chargement_jeu_essai",
+  "tests/test_terminal.py::test_doublons_dans_jeu_essai",
+  "tests/test_terminal.py::test_doublons_vrai_negatif_variante_ville",
+  "tests/test_terminal.py::test_doublons_vrai_positif",
+  "tests/test_terminal.py::test_nature_contact",
+  "tests/test_terminal.py::test_normalisation",
+  "tests/test_terminal.py::test_rapport_qualite_compteurs",
+  "tests/test_terminal.py::test_recherche_filtres",
+  "tests/test_terminal.py::test_recherche_pagination",
+  "tests/test_terminal.py::test_recherche_texte_libre",
+  "tests/test_terminal.py::test_sections"
+]

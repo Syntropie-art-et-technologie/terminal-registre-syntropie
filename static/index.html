@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Terminal Registre — Syntropie</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>Terminal Registre — Syntropie</h1>
+  <p>Consultation et qualité du registre. Lecture seule.</p>
+</header>
+<main>
+  <section id="recherche">
+    <form id="form-recherche">
+      <input type="search" id="q" placeholder="Texte libre : nom, ville, thématique…">
+      <input type="text" id="f-type" placeholder="Type">
+      <input type="text" id="f-section" placeholder="Section">
+      <input type="text" id="f-priorite" placeholder="Priorité">
+      <input type="text" id="f-statut" placeholder="Statut">
+      <button type="submit">Rechercher</button>
+    </form>
+    <p id="resume"></p>
+    <table>
+      <thead><tr><th>Nom</th><th>Type</th><th>Ville / Pays</th><th>Thématiques</th><th>Contact</th><th>Priorité</th><th>Statut</th><th>Section</th></tr></thead>
+      <tbody id="resultats"></tbody>
+    </table>
+  </section>
+  <aside id="qualite">
+    <h2>Panneau qualité</h2>
+    <div id="panneau-qualite">Chargement…</div>
+  </aside>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

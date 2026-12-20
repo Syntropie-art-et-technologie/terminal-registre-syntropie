@@ -1,0 +1,8 @@
+body { font-family: system-ui, sans-serif; margin: 2rem; background: #0b1020; color: #e8ecf8; }
+header h1 { color: #7ab8ff; }
+main { display: grid; grid-template-columns: 3fr 1fr; gap: 2rem; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+th, td { border: 1px solid #2a3555; padding: .4rem; text-align: left; }
+input, button { padding: .45rem; margin: .2rem; background: #16204a; color: #e8ecf8; border: 1px solid #2a3555; }
+button { cursor: pointer; }
+aside { background: #111a38; padding: 1rem; border-radius: 8px; }

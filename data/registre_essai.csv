@@ -1,0 +1,23 @@
+nom,type,ville_pays,thematiques,intersection_syntropie,contact,priorite,statut,section
+Atelier Lumière Fictif,lieu,Paris France,art contemporain; installation,exposition et résidence,contact@atelier-lumiere-fictif.example,haute,vérifié,A01 — Lieux d'exposition
+Atelier  Lumière Fictif,lieu,Paris France,art contemporain,exposition,bonjour@atelier-lumiere-fictif.example,moyenne,à vérifier,A01 — Lieux d'exposition
+Galerie Rivière Inventée,galerie,Lyon France,photographie; art numérique,exposition et vente,formulaire sur le site de la galerie,haute,vérifié,A01 — Lieux d'exposition
+Centre d'Art Montagne Claire,lieu,Grenoble France,art et science,programme de recherche,accueil@montagne-claire.example,moyenne,contacté,R03 — Institutions de recherche
+Fondation Horizon Partagé,fondation,Paris France,mécénat; culture numérique,soutien de projet,formulaire fondation horizon,haute,à vérifier,R09 — Fondations
+Revue Cartographies Ouvertes,revue,Nantes France,critique d'art; édition,publication et critique,redaction@cartographies-ouvertes.example,moyenne,vérifié,R10 — Revues et médias
+Collectif Ondes Croisées,collectif,Marseille France,art sonore; performance,production collaborative,,basse,à vérifier,R11 — Collectifs
+Studio Pixel Arborescent,studio,Bordeaux France,jeu vidéo; réalité virtuelle,co-production numérique,hello@pixel-arborescent.example,haute,contacté,R12 — Web3 et studios
+Laboratoire Matières Vivantes,laboratoire,Toulouse France,biologie; art et science,recherche-création,labo@matieres-vivantes.example,haute,vérifié,R03 — Institutions de recherche
+Maison des Écritures Brèves,lieu,Lille France,poésie; édition,résidence d'écriture,contact@ecritures-breves.example,moyenne,déjà contacté,A01 — Lieux d'exposition
+Festival Signal Estival,festival,Avignon France,arts vivants; numérique,programmation,formulaire festival signal,basse,ne plus contacter,R11 — Collectifs
+Bibliothèque Sonore du Nord,bibliothèque,Lille France,archives; son,partenariat documentaire,archives@sonore-nord.example,moyenne,vérifié,R10 — Revues et médias
+Atelier Lumière Fictif,lieu,Lyon France,art contemporain,antenne régionale,lyon@atelier-lumiere-fictif.example,basse,vérifié,A01 — Lieux d'exposition
+Espace Test Incohérent,lieu,Paris France,art contemporain,exposition,,moyenne,,A01 — Lieux d'exposition
+Galerie Statut Étrange,galerie,Paris France,peinture,exposition,galerie@statut-etrange.example,moyenne,en attente bizarre,A01 — Lieux d'exposition
+Université des Arts Appliqués,université,Strasbourg France,enseignement; recherche,intervention pédagogique,contact@univ-arts-appliques.example,haute,contacté,R03 — Institutions de recherche
+Plateforme Chaîne Créative,plateforme,Paris France,web3; nft art,expérimentation,formulaire plateforme chaine,moyenne,à vérifier,R12 — Web3 et studios
+Théâtre des Formes Lentes,théâtre,Paris France,théâtre; scénographie,co-production,administration@formes-lentes.example,haute,vérifié,A01 — Lieux d'exposition
+Résidence Villa Semences,résidence,Arles France,résidence; écologie,résidence de recherche,bonjour@villa-semences.example,moyenne,contacté,R09 — Fondations
+Musée des Techniques Douces,musée,Paris France,musée; médiation,exposition et médiation,public@musee-techniques-douces.example,haute,déjà contacté,A01 — Lieux d'exposition
+Association Réseau Tissage,association,Saint-Denis France,médiation culturelle,atelier et médiation,contact@reseau-tissage.example,moyenne,vérifié,R11 — Collectifs
+Éditions Marge Mobile,éditeur,Paris France,édition; poésie,publication,editions@marge-mobile.example,basse,à vérifier,R10 — Revues et médias
